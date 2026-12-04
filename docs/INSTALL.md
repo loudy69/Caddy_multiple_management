@@ -31,11 +31,11 @@ Any current Chrome, Edge, Firefox or Safari.
 
 ## 2. Install the console
 
-Copy `caddy-console-1.0.0.tar.gz` (from the [Releases](../../../releases/latest) page) to the console host, then:
+Copy `caddy-console-1.1.0.tar.gz` (from the [Releases](../../../releases/latest) page) to the console host, then:
 
 ```sh
-tar xzf caddy-console-1.0.0.tar.gz
-cd caddy-console-1.0.0
+tar xzf caddy-console-1.1.0.tar.gz
+cd caddy-console-1.1.0
 sudo ./install.sh
 ```
 

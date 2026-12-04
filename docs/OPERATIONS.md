@@ -3,8 +3,13 @@
 Day-to-day use of Caddy Console. Install and setup steps are in the [install guide](INSTALL.md).
 
 ## Select a server
-Use the **Server** dropdown at the top. Everything below (Sites, File manager, Caddyfile) applies to the selected server only.
+Use the **Server** dropdown at the top. Everything below (File manager, Sites, Caddyfile) applies to the selected server only.
 The last dropdown entry, **+ Add server…**, adds a new one; its SSH username is entered in **Settings → Servers**.
+
+## Upload content
+**File manager**: navigate with the breadcrumbs, then **New folder**, **Upload files**, **Upload folder**, drag and drop, or
+**Upload & extract zip**. Uploads are limited by *Max upload size* in Settings. Ticking **Make uploads read-only** applies
+read-only permissions to new files.
 
 ## Create a site
 **Sites → Add site**:
@@ -16,11 +21,6 @@ The last dropdown entry, **+ Add server…**, adds a new one; its SSH username i
 - Options: single-page-app mode, Caddy-managed HTTPS (leave off when TLS is terminated upstream), Disabled
 
 Saving validates the Caddyfile and reloads Caddy. If validation fails the server is left unchanged and the error is shown.
-
-## Upload content
-**File manager**: navigate with the breadcrumbs, then **New folder**, **Upload files**, **Upload folder**, drag and drop, or
-**Upload & extract zip**. Uploads are limited by *Max upload size* in Settings. Ticking **Make uploads read-only** applies
-read-only permissions to new files.
 
 ## Change permissions
 Select items, then **Make read-only** (files 444 / folders 555), **Make read-write** (644 / 755) or **Permissions…** for a custom
